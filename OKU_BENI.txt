@@ -1,0 +1,15 @@
+TUBITAK 2204-C Polar Live AI v4
+
+Calistirma:
+1) Bu klasoru ZIP'ten cikarin.
+2) calistir.bat dosyasina cift tiklayin.
+3) Tarayicida http://127.0.0.1:8050 adresini acin.
+
+Bu surum, mockup tasarimina gore yeniden duzenlenmistir:
+- Ust API baglanti durum seridi
+- Modern KPI kartlari
+- Buyuk merkez harita paneli
+- Sagda canli grafikler
+- Alt kisimda Hakkinda alani
+- API, AI ve rota islem sureleri
+- Baslangic/hedef koordinatlariyla canli veri ve model tahmini

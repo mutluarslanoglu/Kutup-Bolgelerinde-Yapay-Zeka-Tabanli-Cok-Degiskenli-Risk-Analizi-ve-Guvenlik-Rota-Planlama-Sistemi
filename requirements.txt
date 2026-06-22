@@ -1,0 +1,14 @@
+dash
+plotly
+pandas
+numpy
+networkx
+joblib
+reportlab
+scikit-learn
+requests
+netCDF4
+xarray
+h5netcdf
+gunicorn
+copernicusmarine
